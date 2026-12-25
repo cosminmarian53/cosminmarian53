@@ -63,7 +63,7 @@ Simply put, I build fast, reliable software from the ground up, and I hunt for c
 * 🛡️ **Proven Security Track Record:** Ranked **#3 out of 723** researchers in my Cantina debut, with **23+ valid findings** across professional Web3 security audits and vulnerability triage work with Pashov Audit Group.
 * 💻 **End-to-End Engineering:** I build complete web platforms, cross-platform mobile apps, scalable backend APIs, and database architectures.
 * 🎮 **Creative Systems Builder:** Beyond web and security, I enjoy low-level programming, 3D modeling, and building playable games from scratch.
-* 🎧 **Beyond the Screen:** I'm deeply into philosophy (epistemology, ethics, and systems thinking) and almost always work to a carefully curated soundtrack.
+* 🎧 **Beyond the Screen:** I'm deeply into philosophy, history(including history of religions), mythology and music. And almost always work to a carefully curated soundtrack :)).
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
